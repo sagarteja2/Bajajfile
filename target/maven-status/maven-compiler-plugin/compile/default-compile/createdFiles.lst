@@ -1,0 +1,5 @@
+com\example\webhook\model\SolutionRequest.class
+com\example\webhook\model\WebhookResponse.class
+com\example\webhook\service\WebhookService.class
+com\example\webhook\model\WebhookRequest.class
+com\example\webhook\WebhookApplication.class
